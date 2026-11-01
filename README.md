@@ -4,7 +4,7 @@ fullstack engineer with 04+ years of experience specializing in modern frontend 
 building scalable, responsive, and high-performance web applications with a strong focus on user
 experience, performance, and maintainable architecture.
 
-### beyond here.
+### elsewhere.
 
 <samp>
   
