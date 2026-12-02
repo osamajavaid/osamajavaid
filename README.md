@@ -8,10 +8,10 @@ experience, performance, and maintainable architecture.
 
 <samp>
   
-work &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://www.linkedin.com/company/thetkdesigns">@TKDesignes</a><br/>
+work &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://www.linkedin.com/company/thetkdesigns">@TKDesigns</a><br/>
 portfolio &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://awsama.com">awsama.com</a><br/>
 writing &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://medium.com/@osamajavaid">medium.com/@osamajavaid</a><br/>
 linkedin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://linkedin.com/in/iosamajavaid">in/iosamajavaid</a><br/>
 mail &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="mailto:iosamajavaid@gmail.com">iosamajavaid@gmail.com</a><br/>
-whatsapp &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://wa.me/osamajavaid">wa.me/osamajavaid</a>
+whatsapp &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://wa.me/+923229106881">wa.me/osamajavaid</a>
 </samp>
